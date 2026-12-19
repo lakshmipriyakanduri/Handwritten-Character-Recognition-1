@@ -34,6 +34,11 @@ streamlit run app.py     # starts the web app
 ```
 
 ## Screenshots
+![Output 1](Screenshot%202026-04-28%20215034.png)
+
+![Output 2](Screenshot%202026-04-29%20104245.png)
+
+![Test accuracy and prediction](test_accuracy_and_prediction.png)
 
 ![App screenshot](screenshots/app.png)
 
